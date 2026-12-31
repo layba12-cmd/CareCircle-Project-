@@ -1,0 +1,7 @@
+import {Link} from "react-router-dom";
+export default function Welcome(){
+ return <div className="bg-white"><nav className="flex items-center justify-between px-6 py-4"><b className="text-2xl text-teal-900">CareCircle</b><Link className="btn" to="/login">Log in or join</Link></nav>
+ <header className="mx-auto grid max-w-6xl items-center gap-10 px-6 py-14 md:grid-cols-2"><div><h1 className="text-4xl font-bold leading-tight text-teal-950 md:text-6xl">Care for your elders, together.</h1><p className="my-6 text-xl text-slate-600">Plan visits, share tasks and keep every family member informed.</p><Link className="btn inline-block" to="/login">Get started</Link></div><img src="img/family.svg" alt="Illustration of a family" className="w-full drop-shadow-xl"/></header>
+ <section className="mx-auto grid max-w-6xl gap-6 px-6 py-10 md:grid-cols-3">{[["daily","Share daily care","Assign tasks and see who completed them."],["medical","Remember appointments","See upcoming visits on the family dashboard."],["family","Stay connected","One shared record for the whole family."]].map(([i,t,d])=><article key={t} className="card transition hover:-translate-y-1 hover:shadow-xl"><img src={`img/${i}.svg`} alt="" className="mb-4 w-full"/><h2 className="text-xl font-bold">{t}</h2><p className="text-slate-600">{d}</p></article>)}</section>
+ <footer className="bg-teal-900 p-8 text-center text-teal-100">CareCircle, a family care coordination project</footer></div>;
+}
